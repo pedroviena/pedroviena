@@ -1,51 +1,40 @@
-# 👋 Hi, I'm Pedro Viena
+# Pedro Viena
 
-**IT Support Analyst (L1/L2) focused on infrastructure, networking, and automation.**
-I come from a back-end development and test automation background (Java, APIs, CI/CD) and I'm building a strong foundation in operations: Active Directory, networking, Linux, monitoring, and cloud.
+**AI, Data & Machine Learning Engineer** focused on building production-grade Artificial Intelligence systems, high-performance data pipelines, and connected software.
 
-I like finding the root cause, documenting what I fixed, and automating whatever is repetitive.
+I combine analytical rigor with software engineering to turn models and algorithms into scalable, reliable, and low-latency solutions—from RAG architectures and LLM integrations in Python to systems optimization in Rust and telemetry ingestion at the edge.
 
-## 🖥️ Infrastructure Lab (hands-on projects)
+---
 
-I built a corporate-style environment in a lab and documented real troubleshooting scenarios (symptom → hypothesis → test → root cause → fix → prevention).
+### Core Focus
 
-| Project | What I did |
-|---|---|
-| [Corporate environment with AD](link) | Windows Server, AD DS, DNS, DHCP, OUs, GPOs, NTFS permissions, bulk user creation with PowerShell |
-| [Network troubleshooting](link) | DNS/DHCP diagnosis, packet analysis with Wireshark, VPN and RDP |
-| [Linux and databases](link) | PostgreSQL service broken and fixed via `journalctl`, file permissions, remote access |
-| [Monitoring, backup, and deployment](link) | Zabbix, snapshots and restore, standard image with Sysprep |
-| [Microsoft 365 and security](link) | Entra ID, MFA, Conditional Access, phishing response |
-| [Daily L1/L2 support](link) | Printers, slow PCs, hardware, ticketing with SLA in GLPI |
+- **AI & Machine Learning:** RAG architectures, LLM integration & evaluation, semantic search, statistical modeling, and predictive algorithms.
+- **Data & Performance Engineering:** ETL/data pipelines, vector databases, data structures, APIs, and low-latency systems.
+- **Connected Systems & IoT:** Sensor data processing, telemetry ingestion, and Edge AI bridging software with physical environments.
 
-## 🔧 Skills
+---
 
-- **Systems:** Windows Server, Active Directory, Group Policy, Linux (systemctl, journalctl, permissions)
-- **Networking:** TCP/IP, DNS, DHCP, VPN, Wireshark, diagnostics (ping, tracert, nslookup, netstat)
-- **Cloud & DevOps:** AWS (S3, EC2, ECS), Docker, Jenkins, GitHub Actions
-- **Automation:** PowerShell, Bash, Java
-- **Monitoring:** Zabbix
-- **Databases:** PostgreSQL, MySQL, MongoDB, SQL
-- **Microsoft 365:** Entra ID, Exchange Online, Conditional Access
-- **Processes:** ITIL, GLPI, Jira, SLA, technical documentation
+### Tech Stack
 
-## 🚀 Automation & CI/CD Background
+- **Languages:** Python, Rust, SQL, TypeScript
+- **AI & ML:** PyTorch, Scikit-learn, LangChain, LlamaIndex, Hugging Face, XGBoost
+- **Data & Storage:** PostgreSQL, pgvector, Pandas, NumPy, Polars
+- **Infrastructure & Tools:** Docker, FastAPI, Git, GitHub Actions, Linux, AWS / GCP / Azure
+- **Embedded & IoT:** ESP32, Raspberry Pi, MQTT
 
-Projects from my time in software development and quality engineering:
+---
 
-- **[Advanced API Testing](link)**: API test framework with Java, RestAssured, and JUnit5, PostgreSQL integration, Allure reports, and a GitHub Actions pipeline
-- **[UI/E2E Testing with Cypress & Playwright](link)**: critical user flows automated with Page Object Model and CI execution
-- **[Microservices Performance & Security](link)**: load testing with JMeter and vulnerability scanning with OWASP ZAP
-- **[Modular Test Framework](link)**: Java, Jenkins, and Docker/Testcontainers with containerized execution
+### Featured Projects
 
-## 🎓 Education & Courses
+> Pin your top 2–4 repositories below as you ship them:
 
-- B.Sc. in Software Engineering (in progress)
-- Linux Security
-- Network Defense
-- Oracle Cloud Infrastructure Foundations 2025
-- Generative AI, Oracle Next Education (ONE)
+- — End-to-end RAG pipeline with document ingestion, vector search (`pgvector`), and automated evaluation.
+- — High-performance data/algorithm engine built in Rust with Python bindings (`PyO3`).
+- — Telemetry ingestion & anomaly detection pipeline for IoT sensors.
 
-## 📫 Contact
+---
 
-[LinkedIn](link) · [Email](mailto:you@email.com)
+### Connect
+
+- **LinkedIn:** [linkedin.com/in/your-handle](https://www.linkedin.com/in/pedro-arian-viena/))
+- **Email:** pedro.arian.viena@gmail.com
