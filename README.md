@@ -36,5 +36,5 @@ I combine analytical rigor with software engineering to turn models and algorith
 
 ### Connect
 
-- **LinkedIn:** [linkedin.com/in/your-handle](https://www.linkedin.com/in/pedro-arian-viena/))
+- **LinkedIn:** https://www.linkedin.com/in/pedro-arian-viena
 - **Email:** pedro.arian.viena@gmail.com
